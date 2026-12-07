@@ -1,0 +1,259 @@
+{
+  "cleanup": {
+    "complete": true,
+    "local_bytes_reclaimed": 805481356,
+    "local_deleted": [
+      {
+        "bytes": 67108864,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results/outputs/tasks/0/random.bin"
+      },
+      {
+        "bytes": 67108864,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results/outputs/tasks/1/random.bin"
+      },
+      {
+        "bytes": 67108864,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results/outputs/tasks/2/random.bin"
+      },
+      {
+        "bytes": 67108864,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results/outputs/tasks/3/random.bin"
+      },
+      {
+        "bytes": 268522150,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results.tar.gz"
+      },
+      {
+        "bytes": 268522150,
+        "path": "/srv/lab-next/work/biohpc/benchmarks/resource-tuning-20261027/single-stream-baseline.tar.gz"
+      },
+      {
+        "bytes": 803,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-smoke-20261027T230117Z-55a59601/results.tar.gz"
+      },
+      {
+        "bytes": 797,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-smoke-20261027T230305Z-f3befe60/results.tar.gz"
+      }
+    ],
+    "remote_bytes_reclaimed": 268523750,
+    "remote_deleted": [
+      {
+        "bytes": 268522150,
+        "path": "/work/SCCC/s441857/incubyte/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results.tar.gz"
+      },
+      {
+        "bytes": 803,
+        "path": "/work/SCCC/s441857/incubyte/runs/incubyte-smoke-20261027T230117Z-55a59601/results.tar.gz"
+      },
+      {
+        "bytes": 797,
+        "path": "/work/SCCC/s441857/incubyte/runs/incubyte-smoke-20261027T230305Z-f3befe60/results.tar.gz"
+      }
+    ],
+    "requested_by_user": true,
+    "retained": "Maintained tool, source/run identity, small JSON reports, logs and validation records. Synthetic blobs and result archives removed.",
+    "temporary_build_files_removed": true
+  },
+  "compression": {
+    "input_bytes_each": 33554432,
+    "repetitions": 3,
+    "results": [
+      {
+        "cpu_seconds_median": 0.0899,
+        "dataset": "structured_text",
+        "fraction_of_input": 0.007101,
+        "level": 1,
+        "output_bytes": 238284,
+        "wall_seconds_median": 0.0899
+      },
+      {
+        "cpu_seconds_median": 0.2093,
+        "dataset": "structured_text",
+        "fraction_of_input": 0.003398,
+        "level": 9,
+        "output_bytes": 114012,
+        "wall_seconds_median": 0.2093
+      },
+      {
+        "cpu_seconds_median": 0.5639,
+        "dataset": "half_text_half_unique_random",
+        "fraction_of_input": 0.508452,
+        "level": 1,
+        "output_bytes": 17060822,
+        "wall_seconds_median": 0.5639
+      },
+      {
+        "cpu_seconds_median": 0.6869,
+        "dataset": "half_text_half_unique_random",
+        "fraction_of_input": 0.505208,
+        "level": 9,
+        "output_bytes": 16951975,
+        "wall_seconds_median": 0.6869
+      }
+    ],
+    "synthetic_only": true
+  },
+  "link": {
+    "bytes_per_trial": 134217728,
+    "cold_seconds": [
+      1.405220977962017,
+      1.0310235191136599,
+      1.0491770952939987
+    ],
+    "link_mbps": "1000",
+    "median_cold_seconds": 1.0491770952939987,
+    "median_reused_seconds": 0.9653107859194279,
+    "note": "Synthetic zero stream, SSH compression disabled, /dev/null sink; not a shared-filesystem or application benchmark.",
+    "reused_seconds": [
+      0.9428621008992195,
+      0.9729503840208054,
+      0.9653107859194279
+    ],
+    "transfers": [
+      {
+        "MiB_per_second": 51.8,
+        "direction": "upload",
+        "seconds": 2.4712,
+        "streams": 1
+      },
+      {
+        "MiB_per_second": 60.43,
+        "direction": "upload",
+        "seconds": 2.1183,
+        "streams": 2
+      },
+      {
+        "MiB_per_second": 59.01,
+        "direction": "upload",
+        "seconds": 2.169,
+        "streams": 4
+      },
+      {
+        "MiB_per_second": 28.63,
+        "direction": "download",
+        "seconds": 4.4706,
+        "streams": 1
+      },
+      {
+        "MiB_per_second": 39.76,
+        "direction": "download",
+        "seconds": 3.2192,
+        "streams": 2
+      },
+      {
+        "MiB_per_second": 46.23,
+        "direction": "download",
+        "seconds": 2.7689,
+        "streams": 4
+      }
+    ]
+  },
+  "live": {
+    "archive_bytes": 268522150,
+    "archive_sha256": "3cd5778426235db7e113bcd30e9f703df2d308c9a92e04ebb75a9ba40f98634b",
+    "comparison_limits": "One trial per method, four-stream first, single-stream second after shared-storage cache warming; transport protocols differ. Rates include local checksum verification; four-stream also includes assembly.",
+    "job_id": "11240755",
+    "parallel_download": {
+      "MiB_per_second": 45.340846522590496,
+      "bytes": 268522150,
+      "cache_hit": false,
+      "seconds": 5.6479465533047915,
+      "streams": 4
+    },
+    "peak_concurrent_tasks": 4,
+    "reports": [
+      {
+        "bytes": 67108864,
+        "cwd": "/tmp/incubyte-incubyte-pool-bandwidth-20261027T233240Z-35bf7423-r6vb0lsy/tasks/0/code",
+        "finished": 1793143972.7891328,
+        "hostname": "NucleusA053",
+        "input_inode": 469421,
+        "job_id": "11240755",
+        "sha256": "018db022daa5c9f2335ddb612b95a9090ee2b2a6368cf8e506521483e3df20c9",
+        "started": 1793143972.2621415,
+        "task": "0",
+        "threads": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "tmp": "/tmp/incubyte-incubyte-pool-bandwidth-20261027T233240Z-35bf7423-r6vb0lsy/tasks/0/tmp"
+      },
+      {
+        "bytes": 67108864,
+        "cwd": "/tmp/incubyte-incubyte-pool-bandwidth-20261027T233240Z-35bf7423-r6vb0lsy/tasks/1/code",
+        "finished": 1793143972.7813299,
+        "hostname": "NucleusA053",
+        "input_inode": 469421,
+        "job_id": "11240755",
+        "sha256": "171a7dd82ef5f6000c650dca0cce0b782a8c1f9d4ff761ca1159112236a3f9f9",
+        "started": 1793143972.2601879,
+        "task": "1",
+        "threads": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "tmp": "/tmp/incubyte-incubyte-pool-bandwidth-20261027T233240Z-35bf7423-r6vb0lsy/tasks/1/tmp"
+      },
+      {
+        "bytes": 67108864,
+        "cwd": "/tmp/incubyte-incubyte-pool-bandwidth-20261027T233240Z-35bf7423-r6vb0lsy/tasks/2/code",
+        "finished": 1793143972.7803724,
+        "hostname": "NucleusA053",
+        "input_inode": 469421,
+        "job_id": "11240755",
+        "sha256": "c7b9c5b2a44f3b47b3274c20073e14603826d81e96f8107d498b64c6a9ba6bf4",
+        "started": 1793143972.258197,
+        "task": "2",
+        "threads": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "tmp": "/tmp/incubyte-incubyte-pool-bandwidth-20261027T233240Z-35bf7423-r6vb0lsy/tasks/2/tmp"
+      },
+      {
+        "bytes": 67108864,
+        "cwd": "/tmp/incubyte-incubyte-pool-bandwidth-20261027T233240Z-35bf7423-r6vb0lsy/tasks/3/code",
+        "finished": 1793143972.7841191,
+        "hostname": "NucleusA053",
+        "input_inode": 469421,
+        "job_id": "11240755",
+        "sha256": "50964390cdf4a2edbccee9bf39722826edcc004c63ccc8be6bcd9ca66cc33861",
+        "started": 1793143972.2635107,
+        "task": "3",
+        "threads": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "tmp": "/tmp/incubyte-incubyte-pool-bandwidth-20261027T233240Z-35bf7423-r6vb0lsy/tasks/3/tmp"
+      }
+    ],
+    "run_id": "incubyte-pool-bandwidth-20261027T233240Z-35bf7423",
+    "scheduler": "JobID|State|ExitCode|Elapsed\n11240755|COMPLETED|0:0|00:00:08\n11240755.batch|COMPLETED|0:0|00:00:08\n",
+    "shared_input_copies": 1,
+    "single_rsync_and_checksum": {
+      "MiB_per_second": 31.68488411123401,
+      "seconds": 8.082171831279993
+    },
+    "total_fetch_seconds_including_metadata_and_extraction": 7.436995442956686,
+    "worker_timings_seconds": {
+      "archive": 5.8509014919400215,
+      "commands": 0.5615941435098648,
+      "inputs": 0.0538479071110487,
+      "publish": 0.0933035146445036,
+      "source": 0.01390056125819683,
+      "total_before_receipt": 6.79009154252708
+    }
+  },
+  "measured_at": "2026-10-27T23:35:24.806144+00:00",
+  "scope": "Synthetic link/compression probes and one scheduled 256 MiB output workload; not a research application speedup claim.",
+  "selected_config": {
+    "compression_level": 1,
+    "download_streams": 4,
+    "parallel_min_mb": 256
+  }
+}

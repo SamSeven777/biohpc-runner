@@ -1,0 +1,81 @@
+{
+  "cleanup": {
+    "complete": true,
+    "local_bytes_reclaimed": 805481356,
+    "local_deleted": [
+      {
+        "bytes": 67108864,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results/outputs/tasks/0/random.bin"
+      },
+      {
+        "bytes": 67108864,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results/outputs/tasks/1/random.bin"
+      },
+      {
+        "bytes": 67108864,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results/outputs/tasks/2/random.bin"
+      },
+      {
+        "bytes": 67108864,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results/outputs/tasks/3/random.bin"
+      },
+      {
+        "bytes": 268522150,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results.tar.gz"
+      },
+      {
+        "bytes": 268522150,
+        "path": "/srv/lab-next/work/biohpc/benchmarks/resource-tuning-20261027/single-stream-baseline.tar.gz"
+      },
+      {
+        "bytes": 803,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-smoke-20261027T230117Z-55a59601/results.tar.gz"
+      },
+      {
+        "bytes": 797,
+        "path": "/srv/lab-next/work/biohpc/runs/incubyte-smoke-20261027T230305Z-f3befe60/results.tar.gz"
+      }
+    ],
+    "remote_bytes_reclaimed": 268523750,
+    "remote_deleted": [
+      {
+        "bytes": 268522150,
+        "path": "/work/SCCC/s441857/incubyte/runs/incubyte-pool-bandwidth-20261027T233240Z-35bf7423/results.tar.gz"
+      },
+      {
+        "bytes": 803,
+        "path": "/work/SCCC/s441857/incubyte/runs/incubyte-smoke-20261027T230117Z-55a59601/results.tar.gz"
+      },
+      {
+        "bytes": 797,
+        "path": "/work/SCCC/s441857/incubyte/runs/incubyte-smoke-20261027T230305Z-f3befe60/results.tar.gz"
+      }
+    ],
+    "requested_by_user": true,
+    "retained": "Maintained tool, source/run identity, small JSON reports, logs and validation records. Synthetic blobs and result archives removed.",
+    "temporary_build_files_removed": true
+  },
+  "limits": [
+    "No research application speedup was benchmarked. Single-node CPU and array jobs only."
+  ],
+  "live_pool": {
+    "archive_sha256": "3cd5778426235db7e113bcd30e9f703df2d308c9a92e04ebb75a9ba40f98634b",
+    "exit_code": 0,
+    "job_id": "11240755",
+    "peak_concurrent_tasks": 4,
+    "run_id": "incubyte-pool-bandwidth-20261027T233240Z-35bf7423",
+    "shared_input_copies": 1
+  },
+  "local_tests": {
+    "count": 16,
+    "log": "/srv/lab-next/work/biohpc/benchmarks/resource-tuning-20261027/local-tests.log",
+    "result": "passed"
+  },
+  "performance_record": "/srv/lab-next/work/biohpc/PERFORMANCE.json",
+  "source_sha256": {
+    "biohpc.py": "f5eb4e0025e2f12dfcb94d2073da54784df040d53a5197f6781bef88d8deb060",
+    "tests/test_client.py": "b60d4a1cba14d3530ed8996d217140dd955eb9b2e83c404756fc4fbab869ef93",
+    "worker.py": "5c51c976a0e91c795ca589e36027c6beadbff03ac84e049815dd393119467e54"
+  },
+  "verified_at": "2026-10-27T23:35:24.806144+00:00"
+}

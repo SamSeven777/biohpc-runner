@@ -1,0 +1,21 @@
+{
+  "name": "incubyte-pool-bandwidth",
+  "source": "pool-smoke",
+  "partition": "256GBv2",
+  "cpus": 4,
+  "memory": "2G",
+  "time": "00:03:00",
+  "workers": 4,
+  "tasks": [
+    ["python3", "pool_smoke.py"],
+    ["python3", "pool_smoke.py"],
+    ["python3", "pool_smoke.py"],
+    ["python3", "pool_smoke.py"]
+  ],
+  "inputs": [
+    {
+      "source": "/work/SCCC/s441857/incubyte/runs/incubyte-smoke-20261027T230305Z-f3befe60/status.json",
+      "target": "data/reference.json"
+    }
+  ]
+}

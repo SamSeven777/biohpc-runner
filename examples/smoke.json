@@ -1,0 +1,10 @@
+{
+  "name": "incubyte-smoke",
+  "source": "smoke",
+  "partition": "256GBv2",
+  "cpus": 1,
+  "memory": "1G",
+  "time": "00:02:00",
+  "command": ["python3", "smoke.py"],
+  "inputs": []
+}
