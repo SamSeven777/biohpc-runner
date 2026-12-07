@@ -2,6 +2,48 @@
 
 Incubyte keeps development, source packaging, run receipts and fetched results on its local NVMe. UTSW BioHPC runs scheduled computations on node-local scratch. SSH/rsync carries bounded transfers between them; SMB-mounted trees are not a working directory for this client. No daemon or additional Python package is required.
 
+## Where a run executes
+
+The run ID connects the local source snapshot, the Slurm submission and the returned archive. The two entry points are the [client](biohpc.py) and the [worker](worker.py).
+
+```mermaid
+flowchart TD
+    subgraph Local["Incubyte · local NVMe"]
+        Plan["plan · snapshot code and write batch script"]
+        Fetch["fetch · verify checksum and unpack results"]
+    end
+    subgraph HPC["BioHPC · shared storage and scheduler"]
+        Stage["Source archive and run files"]
+        Queue["Slurm job"]
+        Inputs["Selected dataset paths"]
+        Result["Result archive and completion receipt"]
+    end
+    subgraph Node["Compute node · local scratch"]
+        Work["Stage code and inputs, then execute"]
+    end
+    Plan -->|submit · rsync over SSH| Stage
+    Stage -->|sbatch| Queue
+    Queue -->|Start worker| Work
+    Stage -->|Extract snapshot| Work
+    Inputs -->|Copy selected inputs| Work
+    Work -->|Publish outputs and logs| Result
+    Result -->|Download archive| Fetch
+```
+
+## Recovering a lost submission reply
+
+```mermaid
+flowchart TD
+    Retry["Retry submit with the original run ID"] --> LocalID{"Job ID recorded locally?"}
+    LocalID -->|Yes| Return["Return the existing job ID"]
+    LocalID -->|No| RemoteID{"Remote job.id present?"}
+    RemoteID -->|Yes| Save["Record the remote job ID locally"]
+    RemoteID -->|No| Lock{"Can the client acquire submit.lock?"}
+    Lock -->|Yes| Submit["Call sbatch and persist its job ID"]
+    Submit -->|Receipt returned| Save
+    Lock -->|No| Inspect["Inspect job.id.tmp and the Slurm queue"]
+```
+
 ## Use
 
 ```bash
